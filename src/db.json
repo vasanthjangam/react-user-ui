@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Vasanth Kumar",
+      "email": "vasanth@gmail.com",
+      "role": "Developer"
+    },
+    {
+      "id": 2,
+      "name": "Arun",
+      "email": "arun@gmail.com",
+      "role": "Tester"
+    },
+    {
+      "id": 3,
+      "name": "Priya",
+      "email": "priya@gmail.com",
+      "role": "HR"
+    },
+    {
+    "id": 4,
+    "name": "kishore",
+    "email": "kishore@gmail.com",
+    "role": "Data Analyst"
+  }
+  ]
+}
